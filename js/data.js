@@ -17,6 +17,7 @@ const proyectos = [
     {
         id: 3,
         name: "Sistema de gestión administrativa",
+        caso: "caso-gestion-administrativa.html",
         estado: "En producción",
         lenguajes: ["html5", "css3", "js", "laravel", "php", "mysql"],
         descrip: "Sistema interno para una escuela de conductores con 3 sucursales: ventas y caja con cierre diario, matrícula, emisión de certificados oficiales (de ~3 a ~20 por minuto), cobranza con avisos automáticos y pagos en línea con Transbank Webpay Plus, con roles y permisos por usuario.",
@@ -25,6 +26,7 @@ const proyectos = [
     {
         id: 1,
         name: "Administrador de documentos",
+        caso: "caso-nibink.html",
         estado: "En desarrollo",
         lenguajes: ["html5", "css3", "js", "laravel", "php"],
         descrip: "Plataforma para gestionar y organizar documentos de autores, facilitando la creación, edición y almacenamiento de manuscritos de libros de manera eficiente.",

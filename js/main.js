@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     proyectos.forEach((proyecto) => {
         const card = document.createElement("div");
-        card.className = `flex flex-col bg-brand-card p-6 rounded-xl border border-slate-700 transition-all h-full ${proyecto.img.length > 0 ? "hover:border-brand cursor-pointer hover:-translate-y-2 group" : ""}`;
+        card.className = "group flex flex-col bg-brand-card p-6 rounded-xl border border-slate-700 hover:border-brand transition-all h-full";
         card.setAttribute("data-id", proyecto.id);
 
         const langHTML = proyecto.lenguajes
@@ -103,10 +103,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const statusBadge = `<span class="px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border ${statusClass}">${proyecto.estado}</span>`;
 
-        const galleryBadge =
+        // Botones del pie de la tarjeta (área táctil de al menos 44px)
+        const btnBase = "inline-flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-brand-card";
+
+        const galleryBtn =
             proyecto.img.length > 0
-                ? `<div class="inline-flex items-center gap-2 text-xs font-semibold text-brand"><i class="fa-solid fa-image"></i> Ver galería</div>`
-                : `<div class="inline-flex items-center gap-2 text-xs font-semibold text-slate-500"><i class="fa-solid fa-code"></i> Sin capturas disponibles</div>`;
+                ? `<button type="button" data-gallery="${proyecto.id}" class="${btnBase} flex-1 border border-slate-600 text-slate-300 hover:border-brand hover:text-brand"><i class="fa-solid fa-images"></i> Ver galería</button>`
+                : `<span class="inline-flex items-center gap-2 min-h-[44px] text-xs font-semibold text-slate-500"><i class="fa-solid fa-code"></i> Sin capturas disponibles</span>`;
+
+        const casoBtn = proyecto.caso
+            ? `<a href="${proyecto.caso}" class="${btnBase} flex-1 bg-brand-dark border border-brand text-white hover:bg-brand">Ver caso <i class="fa-solid fa-arrow-right"></i></a>`
+            : "";
 
         card.innerHTML = `
             <div class="flex flex-col h-full">
@@ -118,9 +125,9 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="flex flex-col gap-3 items-start">${statusBadge}</div>
                 </div>
                 <p class="text-slate-400 text-sm leading-relaxed flex-grow">${proyecto.descrip}</p>
-                <div class="mt-4 pt-4 border-t border-slate-700/50 flex flex-wrap items-center justify-between gap-2">
-                    ${galleryBadge}
-                    ${proyecto.caso ? `<a href="${proyecto.caso}" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-brand transition-colors">Ver caso <i class="fa-solid fa-arrow-right"></i></a>` : ""}
+                <div class="mt-5 pt-5 border-t border-slate-700/50 flex flex-wrap items-center gap-3">
+                    ${galleryBtn}
+                    ${casoBtn}
                 </div>
             </div>
         `;
@@ -130,11 +137,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 4. Lógica del Modal con Swiper
     container.addEventListener("click", (e) => {
-        if (e.target.closest("a")) return; // Los enlaces (como "Ver caso") no abren la galería
-        const card = e.target.closest("div[data-id]");
-        if (!card) return;
+        // Solo el botón "Ver galería" abre el modal
+        const btn = e.target.closest("button[data-gallery]");
+        if (!btn) return;
 
-        const proyecto = proyectos.find((p) => p.id === parseInt(card.getAttribute("data-id")));
+        const proyecto = proyectos.find((p) => p.id === parseInt(btn.getAttribute("data-gallery")));
 
         if (proyecto && proyecto.img.length > 0) {
             const isMobile = window.innerWidth < 768;

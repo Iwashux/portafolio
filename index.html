@@ -70,7 +70,7 @@
                         class="hidden md:inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-brand-dark hover:bg-brand border border-brand rounded-lg transition-all">
                         <i class="fa-solid fa-download"></i> CV
                     </a>
-                    <button id="mobile-menu-btn" class="md:hidden text-2xl text-slate-300 hover:text-brand transition-colors p-2">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden inline-flex items-center justify-center min-w-[44px] min-h-[44px] text-2xl text-slate-300 hover:text-brand transition-colors">
                         <i class="fa-solid fa-bars"></i>
                     </button>
                 </div>
@@ -87,10 +87,15 @@
                     <p class="max-w-xl text-lg leading-relaxed mx-auto md:mx-0">
                         Construyo sistemas de gestión a medida con Laravel, PHP y MySQL/MariaDB, desde los requerimientos del cliente hasta la puesta en producción. Hoy tengo dos sistemas en producción: uno para una escuela de conductores y otro para una distribuidora de abarrotes.
                     </p>
+                    <ul class="flex flex-wrap justify-center md:justify-start gap-3 text-sm">
+                        <li class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-brand-card border border-slate-700"><i class="fa-solid fa-circle-check text-green-400"></i> 2 sistemas en producción</li>
+                        <li class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-brand-card border border-slate-700"><i class="fa-brands fa-laravel text-[#f55247]"></i> ~2 años con Laravel</li>
+                        <li class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-brand-card border border-slate-700"><i class="fa-solid fa-graduation-cap text-brand"></i> Ingeniero en Informática</li>
+                    </ul>
                     <div class="flex items-center justify-center md:justify-start gap-4 pt-4">
-                        <a href="#proyectos" class="px-6 py-3 bg-brand hover:bg-brand-light text-white font-semibold rounded-lg transition-colors">Ver proyectos</a>
-                        <a href="https://github.com/Iwashux" target="_blank" class="p-3 text-2xl text-slate-400 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/edu-silva-vil/" target="_blank" class="p-3 text-2xl text-slate-400 hover:text-[#0077b5] transition-colors"
+                        <a href="#proyectos" class="px-6 py-3 bg-brand hover:bg-brand-dark text-white font-semibold rounded-lg transition-colors">Ver proyectos</a>
+                        <a href="https://github.com/Iwashux" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-3 text-2xl text-slate-400 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/edu-silva-vil/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-3 text-2xl text-slate-400 hover:text-[#0077b5] transition-colors"
                             ><i class="fa-brands fa-linkedin"></i
                         ></a>
                     </div>
@@ -211,7 +216,7 @@
         </footer>
 
         <!-- Scripts locales separados -->
-        <script src="js/data.js?v2"></script>
-        <script src="js/main.js?v2"></script>
+        <script src="js/data.js?v3"></script>
+        <script src="js/main.js?v3"></script>
     </body>
 </html>

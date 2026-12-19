@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Caso: NibInk, plataforma para escritores | Eduardo Silva V.</title>
+        <meta name="description" content="Caso de estudio: NibInk, plataforma en Laravel para que escritores gestionen sus libros, capítulos, personajes, notas y plazos." />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Caso: NibInk, plataforma para escritores" />
+        <meta property="og:description" content="Biblioteca de obras, editor de manuscritos con TipTap, personajes, notas y calendario de escritura." />
+        <meta property="og:url" content="https://iwashux.github.io/portafolio/caso-nibink.html" />
+        <meta property="og:image" content="https://iwashux.github.io/portafolio/img/proyectos/mi_autor/cap2.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;1,500&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="css/tailwind.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+
+    <body class="bg-brand-bg text-slate-300 font-sans antialiased selection:bg-brand selection:text-white">
+        <header class="fixed top-0 w-full bg-brand-bg/95 backdrop-blur-md border-b border-slate-800 z-50">
+            <nav class="max-w-4xl mx-auto px-6 py-2 flex items-center justify-between">
+                <a href="index.html" class="text-xl font-bold text-white tracking-wider hover:text-brand transition-colors py-2">ESV.</a>
+                <a href="index.html#proyectos" class="inline-flex items-center gap-2 min-h-[44px] px-3 text-sm font-medium rounded-lg hover:text-brand transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    <i class="fa-solid fa-arrow-left"></i> Volver a proyectos
+                </a>
+            </nav>
+        </header>
+
+        <main class="max-w-4xl mx-auto px-6 pt-32 pb-24">
+            <div class="mb-12">
+                <span class="px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border border-yellow-500 text-yellow-400 bg-yellow-500/10">En desarrollo</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-white mt-6 mb-4">NibInk: plataforma para escritores</h1>
+                <p class="text-lg leading-relaxed text-slate-400">
+                    Plataforma que estoy construyendo de forma independiente desde 2025 para ayudar a escritores a organizar todo el ciclo de sus proyectos, desde la planificación hasta la publicación.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-6 text-xs font-semibold">
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">Laravel</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">PHP</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">MySQL</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">JavaScript</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">Docker</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">TipTap</span>
+                </div>
+            </div>
+
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-bullseye text-brand mr-2"></i> El desafío</h2>
+                <p class="leading-relaxed">
+                    Un autor suele tener sus capítulos, personajes, notas y plazos repartidos en documentos y apps distintas. NibInk junta todo en un solo lugar: libros, capítulos, personajes, elementos del mundo, notas y estadísticas.
+                </p>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-6"><i class="fa-solid fa-layer-group text-brand mr-2"></i> Qué construí</h2>
+                <div class="grid gap-4 md:grid-cols-2">
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-book text-brand mr-2"></i> Biblioteca</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Obras organizadas por estado (planificación, borrador, en curso, en revisión, completado, publicado y archivado) con su avance.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-pen-nib text-brand mr-2"></i> Editor de manuscritos</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Editor de texto enriquecido con TipTap; el contenido de cada capítulo se guarda como JSON de ProseMirror.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-users text-brand mr-2"></i> Personajes y elementos</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Fichas de personajes con imagen y elementos del mundo de cada obra; los personajes se pueden reutilizar entre libros.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-note-sticky text-brand mr-2"></i> Notas del autor</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Notas estilo post-it con color, destacadas y reordenables arrastrándolas.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700 md:col-span-2">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-calendar-days text-brand mr-2"></i> Calendario y metas</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Calendario de plazos y eventos, y progreso diario hacia las metas de escritura.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-code text-brand mr-2"></i> Decisiones técnicas</h2>
+                <ul class="space-y-3 leading-relaxed">
+                    <li class="flex gap-3"><i class="fa-solid fa-check text-brand mt-1.5"></i><span>Modelo de datos diseñado desde cero en más de 19 migraciones.</span></li>
+                    <li class="flex gap-3"><i class="fa-solid fa-check text-brand mt-1.5"></i><span>Patrón CRUD compartido entre módulos con un modal global, validación con JustValidate y actualizaciones por AJAX.</span></li>
+                    <li class="flex gap-3"><i class="fa-solid fa-check text-brand mt-1.5"></i><span>Global Scopes de Eloquent para el borrado lógico y para que cada usuario vea solo sus propias obras.</span></li>
+                    <li class="flex gap-3"><i class="fa-solid fa-check text-brand mt-1.5"></i><span>Pestañas del detalle de cada obra que cargan por AJAX y se sincronizan entre sí.</span></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-white mb-2"><i class="fa-solid fa-image text-brand mr-2"></i> Capturas</h2>
+                <p class="text-sm text-slate-500 mb-6">Datos de ejemplo.</p>
+                <div class="grid gap-6">
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap2.png" alt="Inicio con obras recientes, progreso diario y próximos eventos" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Inicio: obras recientes, progreso diario y próximos eventos.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap4.png" alt="Biblioteca con filtros por estado" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Biblioteca: obras filtradas por estado.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap5.png" alt="Detalle de una obra" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Detalle de una obra con sus pestañas de capítulos, personajes, elementos y notas.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap6.png" alt="Notas del autor estilo post-it" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Notas del autor.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap3.png" alt="Calendario de escritura" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Calendario de plazos y metas.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/mi_autor/cap1.png" alt="Pantalla de inicio de sesión" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Inicio de sesión.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <div class="mt-16 flex flex-wrap justify-center gap-4">
+                <a href="index.html#proyectos" class="inline-flex items-center gap-2 min-h-[44px] px-6 text-sm font-semibold text-slate-300 border border-slate-700 hover:border-brand hover:text-brand rounded-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    <i class="fa-solid fa-arrow-left"></i> Ver más proyectos
+                </a>
+                <a href="index.html#contacto" class="inline-flex items-center gap-2 min-h-[44px] px-6 text-sm font-semibold text-white bg-brand-dark hover:bg-brand border border-brand rounded-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    <i class="fa-regular fa-paper-plane"></i> Hablemos
+                </a>
+            </div>
+        </main>
+
+        <footer class="bg-brand-bg py-6 border-t border-slate-800 text-center text-sm text-slate-500">
+            <p>&copy; 2026 Eduardo Silva V.</p>
+        </footer>
+    </body>
+</html>
