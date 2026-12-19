@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
         js: { class: "fa-brands fa-js", color: "#f0db4f" },
         php: { class: "fa-brands fa-php", color: "#777bb4" },
         laravel: { class: "fa-brands fa-laravel", color: "#f55247" },
+        mariadb: { class: "fa-solid fa-database", color: "#00758f" },
     };
 
     // 0. Prevención de acumulación en el historial por enlaces internos

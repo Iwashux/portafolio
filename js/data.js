@@ -16,11 +16,17 @@ const proyectos = [
     },
     {
         id: 2,
-        name: "Tienda de Intercambio",
-        estado: "En desarrollo",
-        lenguajes: ["html5", "css3", "js", "laravel", "php"],
-        descrip: "Plataforma para facilitar y gestionar intercambios de productos o servicios entre usuarios de manera sencilla y segura.",
-        img: [],
+        name: "Sistema de gestión para distribuidora",
+        estado: "En producción",
+        lenguajes: ["html5", "css3", "js", "laravel", "php", "mariadb"],
+        descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito autorizadas por un administrador, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
+        img: [
+            "img/proyectos/distribuidora/cap1.png",
+            "img/proyectos/distribuidora/cap2.png",
+            "img/proyectos/distribuidora/cap3.png",
+            "img/proyectos/distribuidora/cap4.png",
+            "img/proyectos/distribuidora/cap5.png",
+        ],
     },
     {
         id: 3,
