@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <h3 class="text-xl font-bold text-white group-hover:text-brand transition-colors min-h-[3.5rem] flex items-center">${proyecto.name}</h3>
                 </div>
                 <div class="flex gap-2 justify-between items-center mb-4">
-                    <div class="flex gap-1 bg-slate-900/50 p-1 px-2 rounded-lg shrink-0">${langHTML}</div>
+                    <div class="flex gap-2 bg-slate-900/50 p-1 px-2 rounded-lg shrink-0">${langHTML}</div>
                     <div class="flex flex-col gap-3 items-start">${statusBadge}</div>
                 </div>
                 <p class="text-slate-400 text-sm leading-relaxed flex-grow">${proyecto.descrip}</p>

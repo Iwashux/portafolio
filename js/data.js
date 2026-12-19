@@ -3,8 +3,8 @@ const proyectos = [
         id: 2,
         name: "Sistema de gestión para distribuidora",
         estado: "En producción",
-        lenguajes: ["html5", "css3", "js", "laravel", "php", "mariadb"],
-        descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito autorizadas por un administrador, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
+        lenguajes: ["html5", "js", "laravel", "php", "mariadb"],
+        descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito con autorización de un usuario con permiso, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
         caso: "caso-distribuidora.html",
         img: [
             "img/proyectos/distribuidora/cap1.png",
@@ -19,7 +19,7 @@ const proyectos = [
         name: "Sistema de gestión administrativa",
         caso: "caso-gestion-administrativa.html",
         estado: "En producción",
-        lenguajes: ["html5", "css3", "js", "laravel", "php", "mysql"],
+        lenguajes: ["html5", "js", "laravel", "php", "mysql"],
         descrip: "Sistema interno para una escuela de conductores con 3 sucursales: ventas y caja con cierre diario, matrícula, emisión de certificados oficiales (de ~3 a ~20 por minuto), cobranza con avisos automáticos y pagos en línea con Transbank Webpay Plus, con roles y permisos por usuario.",
         img: ["img/proyectos/gestion_administrativa/cap1.png", "img/proyectos/gestion_administrativa/cap2.png", "img/proyectos/gestion_administrativa/cap3.png"],
     },
@@ -28,7 +28,7 @@ const proyectos = [
         name: "Administrador de documentos",
         caso: "caso-nibink.html",
         estado: "En desarrollo",
-        lenguajes: ["html5", "css3", "js", "laravel", "php"],
+        lenguajes: ["html5", "js", "laravel", "php"],
         descrip: "Plataforma para gestionar y organizar documentos de autores, facilitando la creación, edición y almacenamiento de manuscritos de libros de manera eficiente.",
         img: [
             "img/proyectos/mi_autor/cap1.png",
