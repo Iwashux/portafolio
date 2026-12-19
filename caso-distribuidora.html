@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Caso: sistema de gestión para una distribuidora | Eduardo Silva V.</title>
+        <meta name="description" content="Caso de estudio: sistema de gestión a medida para una distribuidora de abarrotes, hecho con Laravel 12, PHP 8.4 y MariaDB y desplegado en un VPS Ubuntu." />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Caso: sistema de gestión para una distribuidora" />
+        <meta property="og:description" content="Caja con boletas térmicas, notas de crédito, precios por pack, facturas XML del SII y despliegue en VPS." />
+        <meta property="og:url" content="https://iwashux.github.io/portafolio/caso-distribuidora.html" />
+        <meta property="og:image" content="https://iwashux.github.io/portafolio/img/proyectos/distribuidora/cap2.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;1,500&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="css/tailwind.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+
+    <body class="bg-brand-bg text-slate-300 font-sans antialiased selection:bg-brand selection:text-white">
+        <header class="fixed top-0 w-full bg-brand-bg/95 backdrop-blur-md border-b border-slate-800 z-50">
+            <nav class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="text-xl font-bold text-white tracking-wider hover:text-brand transition-colors">ESV.</a>
+                <a href="index.html#proyectos" class="inline-flex items-center gap-2 text-sm font-medium hover:text-brand transition-colors">
+                    <i class="fa-solid fa-arrow-left"></i> Volver a proyectos
+                </a>
+            </nav>
+        </header>
+
+        <main class="max-w-4xl mx-auto px-6 pt-32 pb-24">
+            <!-- Encabezado -->
+            <div class="mb-12">
+                <span class="px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border border-green-500 text-green-400 bg-green-500/10">En producción</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-white mt-6 mb-4">Sistema de gestión para una distribuidora</h1>
+                <p class="text-lg leading-relaxed text-slate-400">
+                    Sistema web a medida para una distribuidora de abarrotes. Lo desarrollé de principio a fin, desde los requerimientos del cliente hasta el despliegue en su servidor, y hoy está en producción.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-6 text-xs font-semibold">
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">Laravel 12</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">PHP 8.4</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">MariaDB</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">JavaScript</span>
+                    <span class="px-3 py-1 rounded-lg bg-brand-card border border-slate-700">Ubuntu 24.04</span>
+                </div>
+            </div>
+
+            <!-- El problema -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-store text-brand mr-2"></i> El desafío</h2>
+                <p class="leading-relaxed">
+                    El negocio necesitaba un solo sistema para vender en caja, controlar el stock en bodega y en el local, registrar las compras a proveedores y llevar el historial de boletas y notas de crédito, con permisos distintos según el rol de cada persona.
+                </p>
+            </section>
+
+            <!-- Qué construí -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-6"><i class="fa-solid fa-layer-group text-brand mr-2"></i> Qué construí</h2>
+                <div class="grid gap-4 md:grid-cols-2">
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-cash-register text-brand mr-2"></i> Caja</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Venta por código, nombre o código de barras, impresión de boletas en impresora térmica y pago con dos medios en una misma venta.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-boxes-stacked text-brand mr-2"></i> Catálogo e inventario</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Productos con varias presentaciones (unidad, pack y caja), cada una con su precio, y stock separado por bodega y local con aviso de stock crítico.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-file-invoice text-brand mr-2"></i> Documentos</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Historial de boletas y notas de crédito con filtros por tipo, forma de pago y fecha, más el cierre del día. Las notas de crédito requieren la autorización de un administrador.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-truck-ramp-box text-brand mr-2"></i> Compras y traspasos</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Ingreso de stock leyendo las facturas de proveedores en XML del SII, y traspasos de mercadería entre bodega y local.</p>
+                    </div>
+                    <div class="bg-brand-card p-5 rounded-xl border border-slate-700 md:col-span-2">
+                        <h3 class="font-bold text-white mb-2"><i class="fa-solid fa-user-shield text-brand mr-2"></i> Roles y administración</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Roles de administrador, vendedor y bodega con permisos propios, mantenedores de categorías, proveedores y bodegas, y registro de cambios y de errores del sistema.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Despliegue -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-server text-brand mr-2"></i> Despliegue</h2>
+                <p class="leading-relaxed">
+                    Desplegué el sistema en un VPS con Ubuntu 24.04, configuré el dominio, el DNS y el certificado SSL, y dejé respaldos diarios automáticos de la información.
+                </p>
+            </section>
+
+            <!-- Capturas -->
+            <section>
+                <h2 class="text-2xl font-bold text-white mb-2"><i class="fa-solid fa-image text-brand mr-2"></i> Capturas</h2>
+                <p class="text-sm text-slate-500 mb-6">Tomadas de la versión de demostración, con datos de ejemplo.</p>
+                <div class="grid gap-6">
+                    <figure>
+                        <img src="img/proyectos/distribuidora/cap2.png" alt="Pantalla de caja con productos y carrito" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Caja: productos por presentación y carrito con forma de pago.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/distribuidora/cap1.png" alt="Dashboard con ventas del día y del mes" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Dashboard: ventas del día y del mes, ventas por forma de pago y stock crítico.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/distribuidora/cap3.png" alt="Inventario con presentaciones y stock por bodega" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Inventario: precios por presentación y stock por bodega y local.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/distribuidora/cap4.png" alt="Listado de boletas y notas de crédito" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Documentos: boletas y notas de crédito con filtros.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/proyectos/distribuidora/cap5.png" alt="Administración de roles" class="w-full rounded-xl border border-slate-700" loading="lazy" />
+                        <figcaption class="text-sm text-slate-500 mt-2">Roles: administrador, vendedor y bodega.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <div class="mt-16 text-center">
+                <a href="index.html#contacto" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-brand-dark hover:bg-brand border border-brand rounded-lg transition-all">
+                    <i class="fa-regular fa-paper-plane"></i> Hablemos
+                </a>
+            </div>
+        </main>
+
+        <footer class="bg-brand-bg py-6 border-t border-slate-800 text-center text-sm text-slate-500">
+            <p>&copy; 2026 Eduardo Silva V.</p>
+        </footer>
+    </body>
+</html>

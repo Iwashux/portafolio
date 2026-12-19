@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
         php: { class: "fa-brands fa-php", color: "#777bb4" },
         laravel: { class: "fa-brands fa-laravel", color: "#f55247" },
         mariadb: { class: "fa-solid fa-database", color: "#00758f" },
+        mysql: { class: "fa-solid fa-database", color: "#00758f" },
     };
 
     // 0. Prevención de acumulación en el historial por enlaces internos
@@ -104,8 +105,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const galleryBadge =
             proyecto.img.length > 0
-                ? `<div class="mt-4 pt-4 border-t border-slate-700/50 inline-flex items-center gap-2 text-xs font-semibold text-brand"><i class="fa-solid fa-image"></i> Ver galería</div>`
-                : `<div class="mt-4 pt-4 border-t border-slate-700/50 inline-flex items-center gap-2 text-xs font-semibold text-slate-500"><i class="fa-solid fa-code"></i> Sin capturas disponibles</div>`;
+                ? `<div class="inline-flex items-center gap-2 text-xs font-semibold text-brand"><i class="fa-solid fa-image"></i> Ver galería</div>`
+                : `<div class="inline-flex items-center gap-2 text-xs font-semibold text-slate-500"><i class="fa-solid fa-code"></i> Sin capturas disponibles</div>`;
 
         card.innerHTML = `
             <div class="flex flex-col h-full">
@@ -117,7 +118,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="flex flex-col gap-3 items-start">${statusBadge}</div>
                 </div>
                 <p class="text-slate-400 text-sm leading-relaxed flex-grow">${proyecto.descrip}</p>
-                ${galleryBadge}
+                <div class="mt-4 pt-4 border-t border-slate-700/50 flex flex-wrap items-center justify-between gap-2">
+                    ${galleryBadge}
+                    ${proyecto.caso ? `<a href="${proyecto.caso}" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-brand transition-colors">Ver caso <i class="fa-solid fa-arrow-right"></i></a>` : ""}
+                </div>
             </div>
         `;
 
@@ -126,6 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 4. Lógica del Modal con Swiper
     container.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return; // Los enlaces (como "Ver caso") no abren la galería
         const card = e.target.closest("div[data-id]");
         if (!card) return;
 

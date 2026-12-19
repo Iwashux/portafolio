@@ -3,7 +3,14 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Eduardo Silva V. | Desarrollador de Software</title>
+        <title>Eduardo Silva V. | Desarrollador Full-Stack PHP / Laravel</title>
+        <meta name="description" content="Portafolio de Eduardo Silva V., desarrollador full-stack PHP / Laravel. Sistemas de gestión a medida en producción, desde los requerimientos hasta el despliegue." />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Eduardo Silva V. | Desarrollador Full-Stack PHP / Laravel" />
+        <meta property="og:description" content="Sistemas de gestión a medida con Laravel, PHP y MySQL/MariaDB, desde los requerimientos hasta la puesta en producción." />
+        <meta property="og:url" content="https://iwashux.github.io/portafolio/" />
+        <meta property="og:image" content="https://iwashux.github.io/portafolio/img/og-portafolio.png" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!-- Tipografía Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,26 +23,8 @@
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 
-        <!-- Tailwind CSS -->
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script>
-            tailwind.config = {
-                theme: {
-                    extend: {
-                        fontFamily: { sans: ["Montserrat", "sans-serif"] },
-                        colors: {
-                            brand: {
-                                light: "#d8b4fe",
-                                DEFAULT: "#a855f7",
-                                dark: "#7e22ce",
-                                bg: "#0f172a",
-                                card: "#1e293b",
-                            },
-                        },
-                    },
-                },
-            };
-        </script>
+        <!-- Tailwind CSS compilado (npm run build:css) -->
+        <link rel="stylesheet" href="css/tailwind.css" />
 
         <!-- Estilos Propios -->
         <link rel="stylesheet" href="css/styles.css" />
@@ -94,9 +83,9 @@
                 <div class="space-y-6 text-center md:text-left">
                     <h2 class="text-brand font-medium tracking-wide">Hola, mi nombre es</h2>
                     <h1 class="text-5xl md:text-7xl font-bold text-white">Eduardo Silva V.</h1>
-                    <h3 class="text-3xl md:text-5xl font-bold text-slate-500">Desarrollador de Software.</h3>
+                    <h3 class="text-3xl md:text-5xl font-bold text-slate-500">Desarrollador Full-Stack PHP / Laravel.</h3>
                     <p class="max-w-xl text-lg leading-relaxed mx-auto md:mx-0">
-                        Siempre mejorando y resolviendo. Apasionado por encontrar soluciones eficientes, escribir código limpio y mejorar continuamente en cada desafío técnico.
+                        Construyo sistemas de gestión a medida con Laravel, PHP y MySQL/MariaDB, desde los requerimientos del cliente hasta la puesta en producción. Hoy tengo dos sistemas en producción: uno para una escuela de conductores y otro para una distribuidora de abarrotes.
                     </p>
                     <div class="flex items-center justify-center md:justify-start gap-4 pt-4">
                         <a href="#proyectos" class="px-6 py-3 bg-brand hover:bg-brand-light text-white font-semibold rounded-lg transition-colors">Ver proyectos</a>
@@ -118,12 +107,10 @@
                 <div class="grid md:grid-cols-2 gap-12">
                     <div class="space-y-4 text-lg leading-relaxed text-slate-400">
                         <p>
-                            Soy un desarrollador de software apasionado por la tecnología y el aprendizaje continuo. Me adapto con facilidad a distintos lenguajes de programación y disfruto explorando
-                            nuevas tecnologías para encontrar soluciones eficientes e innovadoras.
+                            Soy Ingeniero en Informática de la Universidad Bernardo O'Higgins y llevo cerca de 2 años desarrollando sistemas de gestión en Laravel. En una escuela de conductores con 3 sucursales digitalicé ventas, caja, matrícula, emisión de certificados y cobranza, e integré pagos en línea con Transbank Webpay Plus.
                         </p>
                         <p>
-                            Siempre busco optimizar procesos y mejorar mis habilidades, enfrentando cada desafío con una mentalidad de crecimiento y resolución de problemas. Mi enfoque es evolucionar
-                            constantemente y aportar valor a cada proyecto en el que participo.
+                            En 2026 hice un sistema a medida para una distribuidora de abarrotes y lo desplegué en un VPS con Ubuntu, dominio, SSL y respaldos diarios. Busco un rol de desarrollador Laravel donde el código llegue a producción y lo usen personas reales todos los días.
                         </p>
                     </div>
 
@@ -224,7 +211,7 @@
         </footer>
 
         <!-- Scripts locales separados -->
-        <script src="js/data.js?v1"></script>
-        <script src="js/main.js?v1"></script>
+        <script src="js/data.js?v2"></script>
+        <script src="js/main.js?v2"></script>
     </body>
 </html>

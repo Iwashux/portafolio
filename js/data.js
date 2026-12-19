@@ -1,5 +1,28 @@
 const proyectos = [
     {
+        id: 2,
+        name: "Sistema de gestión para distribuidora",
+        estado: "En producción",
+        lenguajes: ["html5", "css3", "js", "laravel", "php", "mariadb"],
+        descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito autorizadas por un administrador, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
+        caso: "caso-distribuidora.html",
+        img: [
+            "img/proyectos/distribuidora/cap1.png",
+            "img/proyectos/distribuidora/cap2.png",
+            "img/proyectos/distribuidora/cap3.png",
+            "img/proyectos/distribuidora/cap4.png",
+            "img/proyectos/distribuidora/cap5.png",
+        ],
+    },
+    {
+        id: 3,
+        name: "Sistema de gestión administrativa",
+        estado: "En producción",
+        lenguajes: ["html5", "css3", "js", "laravel", "php", "mysql"],
+        descrip: "Sistema interno para una escuela de conductores con 3 sucursales: ventas y caja con cierre diario, matrícula, emisión de certificados oficiales (de ~3 a ~20 por minuto), cobranza con avisos automáticos y pagos en línea con Transbank Webpay Plus, con roles y permisos por usuario.",
+        img: ["img/proyectos/gestion_administrativa/cap1.png", "img/proyectos/gestion_administrativa/cap2.png", "img/proyectos/gestion_administrativa/cap3.png"],
+    },
+    {
         id: 1,
         name: "Administrador de documentos",
         estado: "En desarrollo",
@@ -13,28 +36,6 @@ const proyectos = [
             "img/proyectos/mi_autor/cap5.png",
             "img/proyectos/mi_autor/cap6.png",
         ],
-    },
-    {
-        id: 2,
-        name: "Sistema de gestión para distribuidora",
-        estado: "En producción",
-        lenguajes: ["html5", "css3", "js", "laravel", "php", "mariadb"],
-        descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito autorizadas por un administrador, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
-        img: [
-            "img/proyectos/distribuidora/cap1.png",
-            "img/proyectos/distribuidora/cap2.png",
-            "img/proyectos/distribuidora/cap3.png",
-            "img/proyectos/distribuidora/cap4.png",
-            "img/proyectos/distribuidora/cap5.png",
-        ],
-    },
-    {
-        id: 3,
-        name: "Sistema de gestión administrativa",
-        estado: "En producción",
-        lenguajes: ["html5", "css3", "js", "laravel", "php"],
-        descrip: "Plataforma web para la gestión integral de procesos administrativos, que permite administrar usuarios, registros, pagos, certificaciones y controlar accesos mediante un sistema de roles y permisos personalizables.",
-        img: ["img/proyectos/gestion_administrativa/cap1.png", "img/proyectos/gestion_administrativa/cap2.png", "img/proyectos/gestion_administrativa/cap3.png"],
     },
 ];
 
