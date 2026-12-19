@@ -5,7 +5,7 @@ const proyectos = [
         estado: "En producción",
         lenguajes: ["html5", "css3", "js", "laravel", "php", "mariadb"],
         descrip: "Sistema web a medida para una distribuidora de abarrotes: caja con boletas en impresora térmica y pago con dos medios, notas de crédito autorizadas por un administrador, catálogo con precios por pack, carga de facturas XML del SII y roles de administrador, vendedor y bodega. Desplegado en un VPS Ubuntu con dominio, SSL y respaldos diarios.",
-        caso: "caso-distribuidora.html",
+        caso: "caso.html?id=distribuidora",
         img: [
             "img/proyectos/distribuidora/cap1.png",
             "img/proyectos/distribuidora/cap2.png",
@@ -17,7 +17,7 @@ const proyectos = [
     {
         id: 3,
         name: "Sistema de gestión administrativa",
-        caso: "caso-gestion-administrativa.html",
+        caso: "caso.html?id=gestion-administrativa",
         estado: "En producción",
         lenguajes: ["html5", "css3", "js", "laravel", "php", "mysql"],
         descrip: "Sistema interno para una escuela de conductores con 3 sucursales: ventas y caja con cierre diario, matrícula, emisión de certificados oficiales (de ~3 a ~20 por minuto), cobranza con avisos automáticos y pagos en línea con Transbank Webpay Plus, con roles y permisos por usuario.",
@@ -26,7 +26,7 @@ const proyectos = [
     {
         id: 1,
         name: "Administrador de documentos",
-        caso: "caso-nibink.html",
+        caso: "caso.html?id=nibink",
         estado: "En desarrollo",
         lenguajes: ["html5", "css3", "js", "laravel", "php"],
         descrip: "Plataforma para gestionar y organizar documentos de autores, facilitando la creación, edición y almacenamiento de manuscritos de libros de manera eficiente.",
