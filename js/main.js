@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const statusBadge = `<span class="px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border ${statusClass}">${proyecto.estado}</span>`;
 
         // Botones del pie de la tarjeta (área táctil de al menos 44px)
-        const btnBase = "inline-flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-brand-card";
+        const btnBase = "inline-flex items-center justify-center gap-2 whitespace-nowrap min-h-[44px] px-4 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-brand-card";
 
         const galleryBtn =
             proyecto.img.length > 0
