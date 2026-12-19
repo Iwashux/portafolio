@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     proyectos.forEach((proyecto) => {
         const card = document.createElement("div");
-        card.className = "group flex flex-col bg-brand-card p-6 rounded-xl border border-slate-700 hover:border-brand transition-all h-full";
+        card.className = "group flex flex-col bg-brand-card p-5 sm:p-6 rounded-xl border border-slate-700 hover:border-brand transition-all h-full";
         card.setAttribute("data-id", proyecto.id);
 
         const langHTML = proyecto.lenguajes
@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const statusClass = proyecto.estado === "En producción" ? "border-green-500 text-green-400 bg-green-500/10" : "border-yellow-500 text-yellow-400 bg-yellow-500/10";
 
-        const statusBadge = `<span class="px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border ${statusClass}">${proyecto.estado}</span>`;
+        const statusBadge = `<span class="whitespace-nowrap px-3 py-1 text-[10px] uppercase tracking-wider font-bold rounded-full border ${statusClass}">${proyecto.estado}</span>`;
 
         // Botones del pie de la tarjeta (área táctil de al menos 44px)
         const btnBase = "inline-flex items-center justify-center gap-2 whitespace-nowrap min-h-[44px] px-4 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-brand-card";
@@ -120,7 +120,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="flex items-start mb-4">
                     <h3 class="text-xl font-bold text-white group-hover:text-brand transition-colors min-h-[3.5rem] flex items-center">${proyecto.name}</h3>
                 </div>
-                <div class="flex gap-2 justify-between items-center mb-4">
+                <div class="flex flex-wrap gap-2 justify-between items-center mb-4">
                     <div class="flex gap-2 bg-slate-900/50 p-1 px-2 rounded-lg shrink-0">${langHTML}</div>
                     <div class="flex flex-col gap-3 items-start">${statusBadge}</div>
                 </div>
